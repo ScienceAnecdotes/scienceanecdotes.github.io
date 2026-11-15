@@ -25,6 +25,19 @@
   "refs": ["Loftus, E. F., & Palmer, J. C. (1974). Reconstruction of automobile destruction: An example of the interaction between language and memory. | Loftus, E. F. (1995). Remembering dangerously. Skeptical Inquirer(source of the lost in the mall study) | Nader, K., Schafe, G. E., & Le Doux, J. E. (2000). Fear memories require protein synthesis in the amygdala for reconsolidation after retrieval. | Neisser, U., & Harsch, N. (1992). Phantom flashbulbs: False recollections of hearing the news about Challenger. In E. Winograd & U. Neisser (Eds.), Affect and accuracy in recall (pp. 9–31). Cambridge University Press."]
 },
   {
+  "id": "your-coffee-cup-and-a-donut-are-the-same-object",
+  "section": "anecdote",
+  "title": "Your Coffee Cup and a Donut Are the Same Object",
+  "date": "2026-11-15",
+  "teaser": "Mathematicians can prove, with total rigor, that your coffee mug and a donut are literally the same shape, because topology only cares about counting holes. This piece explains the real theorem behind the claim and shows how it won a Nobel Prize in Physics for describing an entirely new class of materials.",
+  "author": "Zainab Salami",
+  "field": "Math",
+  "instagram": "zainab_salami_",
+  "level": "School Education.",
+  "pdf": "pdfs/YourCoffeeCupAndADonutAreTheSameObjectCommunity.pdf",
+  "refs": ["Munkres, J. R. (2000). Topology (2nd ed.). Prentice Hall. (standard reference for homeomorphism, genus, Euler characteristic) | Nakahara, M. (2003). Geometry, Topology and Physics (2nd ed.). Institute of Physics Publishing. | The Royal Swedish Academy of Sciences. (2016). Scientific Background on the Nobel Prize in Physics 2016: Topological Phase Transitions and Topological Phases of Matter. | Hasan, M. Z., & Kane, C. L. (2010). Colloquium: Topological insulators. Reviews of Modern Physics, 82(4), 3045–3067."]
+},
+  {
   "id": "could-your-brain-invent-a-person",
   "section": "anecdote",
   "title": "Could Your Brain Invent a Person?",
